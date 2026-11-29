@@ -97,7 +97,7 @@
     #eventaura-welcome:after{box-shadow:0 0 12px rgba(255,224,174,.75)}
     @media(max-width:600px){#eventaura-welcome::before{background-image:linear-gradient(rgba(38,20,30,.40),rgba(38,20,30,.40)),url("/welcome-bg-mobile.jpg");background-position:center;background-size:cover;filter:blur(6px)}#eventaura-welcome{padding:20px 16px}#eventaura-welcome h1{font-size:clamp(26px,8vw,34px)}}
     
-    /* 7-second EventAura welcome screen */
+    /* 2-second EventAura welcome screen */
     #eventaura-welcome{position:fixed;inset:0;z-index:99999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:24px;text-align:center;background:radial-gradient(circle at 50% 38%,#fff 0,#fff7fa 48%,#f6e4eb 100%);opacity:1;visibility:visible;transition:opacity .65s ease,visibility .65s ease}
     #eventaura-welcome.is-leaving{opacity:0;visibility:hidden;pointer-events:none}
     #eventaura-welcome img{width:clamp(130px,22vw,210px);height:clamp(130px,22vw,210px);object-fit:contain;border-radius:50%;filter:drop-shadow(0 12px 24px rgba(105,48,72,.16));animation:ea-logo-in .9s ease both}
@@ -631,7 +631,7 @@ const menu=document.getElementById('menu'),links=document.getElementById('navlin
       document.documentElement.style.overflow='';
       document.body.style.overflow='';
       window.setTimeout(function(){welcome.remove()},700);
-    },3000);
+    },2000);
   }
   if(document.readyState==='complete') requestAnimationFrame(showEventAuraWelcome);
   else window.addEventListener('load',function(){requestAnimationFrame(showEventAuraWelcome)},{once:true});
