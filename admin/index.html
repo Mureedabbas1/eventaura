@@ -726,11 +726,18 @@ function eventAuraWhatsApp(row){
   if(lower==='mr'||lower==='mrs'||lower==='ms'||lower==='dr')return lower.charAt(0).toUpperCase()+lower.slice(1)+'.';
   return lower.charAt(0).toUpperCase()+lower.slice(1);
  }).join(' ');
+ const eventType=String(row['Event Type']||row.EventType||'').trim();
+ const city=String(row.City||'').trim();
+ const statusLabel=status==='advance received'?'Confirmed':status==='in progress'?'In Progress':status.charAt(0).toUpperCase()+status.slice(1);
  const lines=['Hello '+customerName+',','',opening];
  if(status!=='completed'){
-  lines.push('','Booking Details:','Booking ID: '+(row['Booking ID']||'—'),'Event Date: '+eventDate,'Venue: '+venue,'Total Bill: '+money(row.Budget),'Advance Received: '+money(row.Advance),'Remaining Balance: '+money(due));
+  lines.push('','Booking Details:','Booking ID: '+(row['Booking ID']||'—'));
+  if(eventType)lines.push('Event Type: '+eventType);
+  lines.push('Event Date: '+eventDate,'Venue: '+(row.Venue||'—'));
+  if(city)lines.push('City: '+city);
+  lines.push('Total Bill: '+money(row.Budget),'Advance Received: '+money(row.Advance),'Remaining Balance: '+money(due),'Booking Status: '+statusLabel);
  }
- lines.push('','visit our Website: https://eventaura.space','','Instagram: https://www.instagram.com/eventaura1','','Mail:support@eventaura.space','','share your feed back : https://eventaura.space/feedback','','For any questions, feedback, or future bookings, feel free to contact us.','For more details -----> DM +923005019272','','Best Regards,','Team EventAura Decor');
+ lines.push('','Website: https://eventaura.space','','Instagram: https://www.instagram.com/eventaura1','','Email: support@eventaura.space','','Feedback: https://eventaura.space/feedback','','Important Contact Information:','This number is dedicated to sending your booking details and updates only.','For questions, changes, or any other communication, please contact us on WhatsApp: +92 300 5019272','','Thank you for choosing EventAura!','','Best Regards,','Team EventAura Decor');
  window.open('https://wa.me/'+phone+'?text='+encodeURIComponent(lines.join('\n')),'_blank','noopener');
 }
 // Search bookings by customer name, phone number, or booking ID from any admin page.
