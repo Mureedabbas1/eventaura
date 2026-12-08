@@ -256,6 +256,22 @@ html[data-theme="dark"] .theme-toggle{background:#332633!important;color:#ffe0eb
 }
 </style>
 
+
+<style id="eventaura-custom-hero-slider">
+.hero-slider{position:relative;padding-bottom:96px}
+.hero-slider .hero-slide{display:none;animation:eaHeroFade .65s ease both}
+.hero-slider .hero-slide.is-active{display:block}
+.hero-slider .hero-grid{min-height:470px}
+.hero-slider .hero-slide-dots{display:flex;align-items:center;gap:9px}
+.hero-slider .hero-slide-dots button{width:9px;height:9px;padding:0;border:0;border-radius:50%;background:#d9b8c5;cursor:pointer;transition:width .25s,background .25s}
+.hero-slider .hero-slide-dots button.is-active{width:27px;border-radius:8px;background:#bd557d}
+.hero-slider-nav{position:absolute;left:50%;bottom:34px;transform:translateX(-50%);display:flex;align-items:center;gap:18px;z-index:3}
+.hero-slide-arrow{width:34px;height:34px;border:1px solid #d9b8c5;border-radius:50%;background:rgba(255,255,255,.82);color:#a94369;font-size:24px;line-height:1;cursor:pointer;transition:.2s}
+.hero-slide-arrow:hover{background:#bd557d;color:#fff;border-color:#bd557d}
+@keyframes eaHeroFade{from{opacity:.25;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:700px){.hero-slider{padding-bottom:78px}.hero-slider .hero-grid{min-height:0}.hero-slider-nav{bottom:23px}.hero-slider .hero-slide-dots button{width:8px;height:8px}.hero-slider .hero-slide-dots button.is-active{width:23px}.hero-slide-arrow{width:32px;height:32px}}
+@media(prefers-reduced-motion:reduce){.hero-slider .hero-slide{animation:none}}
+</style>
 </head>
 <body>
   <div id="eventaura-welcome" role="status" aria-label="Welcome to EventAura">
@@ -271,10 +287,25 @@ html[data-theme="dark"] .theme-toggle{background:#332633!important;color:#ffe0eb
     <div class="nav-actions"><button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">☾ Dark mode</button></div><button class="menu" id="menu" aria-label="Open menu">☰</button>
   </div></header>
   <main>
-    <section class="hero" id="home"><div class="container hero-grid">
-      <div><span class="eyebrow">Thoughtfully styled celebrations</span><h1>Moments made<br><em>magical.</em></h1><p class="hero-copy">From intimate gatherings to once-in-a-lifetime celebrations, we bring your vision to life with thoughtful details, beautiful styling and a little extra sparkle.</p><div class="hero-actions"><a class="btn btn-primary" href="#contact">Let's Plan Together&nbsp; ↗</a><a class="btn btn-outline" href="#gallery">Explore Our Work</a></div><div class="hero-note"><span class="mini-dots"><i></i><i></i><i></i></span> Creating beautiful memories in Lahore, Gujranwala &amp; Islamabad, Rawalpindi</div></div>
-      <div class="hero-art"><div class="hero-photo"><img src="https://images.unsplash.com/photo-1530103862676-de8c9deba1d?auto=format&fit=crop&w=1100&q=85" alt="Elegant pink celebration decorations" onerror="this.src='https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1100&q=85'"></div><div class="gold-ring"></div><div class="floating-card"><strong>Your day. Your story.</strong>Beautifully brought to life ✦</div></div>
-    </div></section>
+    <section class="hero hero-slider" id="home" aria-label="EventAura highlights">
+      <div class="hero-slide is-active" data-hero-slide>
+        <div class="container hero-grid">
+          <div><span class="eyebrow">Thoughtfully styled celebrations</span><h1>Moments made<br><em>magical.</em></h1><p class="hero-copy">From intimate gatherings to once-in-a-lifetime celebrations, we bring your vision to life with thoughtful details, beautiful styling and a little extra sparkle.</p><div class="hero-actions"><a class="btn btn-primary" href="#contact">Let's Plan Together&nbsp; ↗</a><a class="btn btn-outline" href="#gallery">Explore Our Work</a></div><div class="hero-note"><span class="mini-dots"><i></i><i></i><i></i></span> Creating beautiful memories in Lahore, Gujranwala &amp; Islamabad, Rawalpindi</div></div>
+          <div class="hero-art"><div class="hero-photo"><img src="https://images.unsplash.com/photo-1530103862676-de8c9deba1d?auto=format&fit=crop&w=1100&q=85" alt="Elegant pink celebration decorations" onerror="this.src='https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1100&q=85'"></div><div class="gold-ring"></div><div class="floating-card"><strong>Your day. Your story.</strong>Beautifully brought to life ✦</div></div>
+        </div>
+      </div>
+      <div class="hero-slide" data-hero-slide aria-hidden="true">
+        <div class="container hero-grid">
+          <div><span class="eyebrow">Your imagination, our creation</span><h1>A theme made<br><em>just for you.</em></h1><p class="hero-copy">Have your own idea, colour palette or dream setup? Share your vision with us. Our team will shape a completely customised event theme around your style, and bring the whole setup to life.</p><div class="hero-actions"><a class="btn btn-primary" href="https://wa.me/923005019272?text=Hi%20EventAura%21%20I%20have%20an%20idea%20for%20a%20custom%20event%20theme.%20I%27d%20love%20your%20team%20to%20design%20it%20and%20handle%20the%20complete%20setup." target="_blank" rel="noopener">Create My Custom Theme&nbsp; ↗</a><a class="btn btn-outline" href="#gallery">See Our Work</a></div><div class="hero-note"><span class="mini-dots"><i></i><i></i><i></i></span> Your idea. Our creativity. Complete event styling.</div></div>
+          <div class="hero-art"><div class="hero-photo"><img src="https://raw.githubusercontent.com/Mureedabbas1/eventaura/main/Backgroud%20for%20welcom%20screen.jpg" alt="EventAura custom-designed celebration setup"></div><div class="gold-ring"></div><div class="floating-card"><strong>Dream it. We'll create it.</strong>Designed around your vision ✦</div></div>
+        </div>
+      </div>
+      <div class="hero-slider-nav" aria-label="Hero slides">
+        <button type="button" class="hero-slide-arrow" data-hero-prev aria-label="Previous slide">‹</button>
+        <div class="hero-slide-dots"><button type="button" class="is-active" data-hero-dot="0" aria-label="Show slide 1"></button><button type="button" data-hero-dot="1" aria-label="Show custom theme slide"></button></div>
+        <button type="button" class="hero-slide-arrow" data-hero-next aria-label="Next slide">›</button>
+      </div>
+    </section>
     <div class="trust"><div class="container trust-row"><span><b>✦</b> Personalised event styling</span><span><b>♡</b> Thoughtful little details</span><span><b>✧</b> Lahore, Gujranwala &amp; Islamabad, Rawalpindi</span><span><b>❀</b> Memories that last</span></div></div>
     <section class="services" id="services"><div class="container"><div class="section-head"><span class="eyebrow">What we create</span><h2>Every occasion, an aura of its own</h2><p>Whether it's a joyful birthday or an elegant family celebration, we make every detail feel special.</p></div><div class="service-grid">
       <article class="service-card"><img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=900&q=80" alt="Birthday party decor"><div class="service-body"><small>01 · Celebrate</small><h3>Birthday Celebrations</h3><p>Beautiful backdrops, balloons and personalised touches for a day full of joy.</p></div></article>
@@ -653,6 +684,33 @@ const menu=document.getElementById('menu'),links=document.getElementById('navlin
   window.setTimeout(function(){if(label)label.textContent="Install App";},3200);
  });
  if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){});});}
+})();
+</script>
+
+<script id="eventaura-hero-slider-controller">
+(function(){
+ const slider=document.querySelector('.hero-slider');
+ if(!slider)return;
+ const slides=[...slider.querySelectorAll('[data-hero-slide]')];
+ const dots=[...slider.querySelectorAll('[data-hero-dot]')];
+ if(slides.length<2)return;
+ let current=0,timer=null;
+ function show(index){
+  current=(index+slides.length)%slides.length;
+  slides.forEach((slide,i)=>{const active=i===current;slide.classList.toggle('is-active',active);slide.setAttribute('aria-hidden',String(!active));});
+  dots.forEach((dot,i)=>{const active=i===current;dot.classList.toggle('is-active',active);dot.setAttribute('aria-pressed',String(active));});
+ }
+ function stop(){if(timer){clearInterval(timer);timer=null;}}
+ function start(){stop();if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)timer=setInterval(()=>show(current+1),6000);}
+ slider.querySelector('[data-hero-prev]').addEventListener('click',()=>{show(current-1);start();});
+ slider.querySelector('[data-hero-next]').addEventListener('click',()=>{show(current+1);start();});
+ dots.forEach((dot,i)=>dot.addEventListener('click',()=>{show(i);start();}));
+ slider.addEventListener('mouseenter',stop);
+ slider.addEventListener('mouseleave',start);
+ slider.addEventListener('focusin',stop);
+ slider.addEventListener('focusout',start);
+ document.addEventListener('visibilitychange',()=>document.hidden?stop():start());
+ show(0);start();
 })();
 </script>
 </body>
