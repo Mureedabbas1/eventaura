@@ -272,6 +272,73 @@ html[data-theme="dark"] .theme-toggle{background:#332633!important;color:#ffe0eb
 @media(max-width:700px){.hero-slider{padding-bottom:78px}.hero-slider .hero-grid{min-height:0}.hero-slider-nav{bottom:23px}.hero-slider .hero-slide-dots button{width:8px;height:8px}.hero-slider .hero-slide-dots button.is-active{width:23px}.hero-slide-arrow{width:32px;height:32px}}
 @media(prefers-reduced-motion:reduce){.hero-slider .hero-slide{animation:none}}
 </style>
+
+<style id="eventaura-unified-theme-colors">
+:root{
+ --ea-bg:#fff9f6;--ea-surface:#ffffff;--ea-surface-soft:#fff4f7;--ea-surface-card:#fffaf8;
+ --ea-text:#382630;--ea-muted:#76636d;--ea-border:#ecdce3;--ea-pink:#c85d83;--ea-pink-strong:#a94369;
+ --ea-gold:#b58b50;--ea-shadow:0 16px 42px rgba(91,48,67,.10);
+}
+html[data-theme="dark"]{
+ color-scheme:dark;
+ --cream:#17131a;--white:#211b24;--ink:#f8edf2;--muted:#c9b9c3;--rose:#392633;
+ --pink:#ed91b1;--pink-dark:#f0a1bd;--gold:#d8b77a;--shadow:0 18px 48px rgba(0,0,0,.34);
+ --ea-bg:#17131a;--ea-surface:#211b24;--ea-surface-soft:#261e29;--ea-surface-card:#29212c;
+ --ea-text:#f8edf2;--ea-muted:#c9b9c3;--ea-border:#4b3948;--ea-pink:#ed91b1;--ea-pink-strong:#f0a1bd;
+ --ea-gold:#dfc18a;--ea-shadow:0 16px 42px rgba(0,0,0,.28);
+}
+body{background:var(--ea-bg)!important;color:var(--ea-text)!important}
+header{background:color-mix(in srgb,var(--ea-surface) 88%,transparent)!important;border-color:var(--ea-border)!important}
+.navlinks{color:var(--ea-text)!important}
+.navlinks a:not(.nav-theme-btn){color:var(--ea-text)!important}
+.navlinks a:hover{color:var(--ea-pink-strong)!important}
+.brand-name{color:var(--ea-text)}
+.menu{color:var(--ea-text)!important}
+.hero{background:radial-gradient(ellipse at 85% 25%,color-mix(in srgb,var(--ea-pink) 16%,transparent) 0,transparent 40%),linear-gradient(120deg,var(--ea-bg),var(--ea-surface-soft) 62%,var(--ea-bg))!important}
+.hero-copy,.hero-note,.section-head p,.about-text p,.service-body p,.step p,.contact-info p,.review-subhead p,.review-intro,.review-note,.form-hint,.footer-copy{color:var(--ea-muted)!important}
+h1,h2,h3,.service-body h3,.step h3,.review-subhead h3{color:var(--ea-text)}
+h1 em{color:var(--ea-pink)!important}
+.eyebrow{color:var(--ea-pink-strong)!important}
+.btn-outline{background:var(--ea-surface)!important;color:var(--ea-pink-strong)!important;border-color:var(--ea-border)!important}
+.btn-outline:hover{background:var(--ea-surface-soft)!important}
+.floating-card{background:color-mix(in srgb,var(--ea-surface) 92%,transparent)!important;color:var(--ea-text)!important;border-color:var(--ea-border)!important}
+.trust,.services,.gallery,.contact{background:var(--ea-surface)!important;border-color:var(--ea-border)!important}
+.trust-row,.feature-list span{color:var(--ea-muted)!important}
+.service-card,.real-gallery figure,.portfolio-grid figure,.step,.review-wrap,.published-review,.booking-form,.team-card,.theme-card{
+ background:var(--ea-surface-card)!important;border-color:var(--ea-border)!important;color:var(--ea-text)!important;box-shadow:var(--ea-shadow)
+}
+.about,.process,.reviews,.trusted-team,.themes-section{background:linear-gradient(125deg,var(--ea-surface-soft),var(--ea-bg) 70%)!important}
+.service-body small,.portfolio-grid figcaption,.real-gallery figcaption{color:var(--ea-muted)!important}
+.contact-detail{border-color:var(--ea-border)!important;color:var(--ea-text)!important}
+.contact-detail b,.form-status{color:var(--ea-pink-strong)!important}
+.field label{color:var(--ea-muted)!important}
+.field input,.field select,.field textarea{
+ background:var(--ea-surface)!important;color:var(--ea-text)!important;border-color:var(--ea-border)!important;
+}
+.field input::placeholder,.field textarea::placeholder{color:var(--ea-muted)!important;opacity:.8}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--ea-pink)!important;box-shadow:0 0 0 3px color-mix(in srgb,var(--ea-pink) 16%,transparent)!important}
+.step-num{background:color-mix(in srgb,var(--ea-pink) 16%,var(--ea-surface))!important;color:var(--ea-pink-strong)!important}
+.published-review p,.published-review small,.review-rating{color:var(--ea-muted)!important}
+.theme-placeholder{color:var(--ea-pink-strong)!important;background:radial-gradient(circle at 25% 20%,var(--ea-surface),var(--ea-surface-soft) 78%)!important}
+.theme-placeholder span{color:var(--ea-muted)!important}
+.theme-select,.nav-cta,.btn-primary{background:linear-gradient(135deg,#d87598,#b84d75)!important;color:#fff!important}
+.theme-arrow,.hero-slide-arrow{background:var(--ea-surface)!important;color:var(--ea-pink-strong)!important;border-color:var(--ea-border)!important}
+.hero-slide-dots button{background:var(--ea-border)!important}
+.hero-slide-dots button.is-active{background:var(--ea-pink)!important}
+html[data-theme="dark"] .hero{background:radial-gradient(ellipse at 85% 25%,rgba(237,145,177,.12) 0,transparent 40%),linear-gradient(120deg,#1b1720,#261d29 62%,#1b1720)!important}
+html[data-theme="dark"] .hero-photo{background:#302431!important}
+html[data-theme="dark"] .floating-card{background:rgba(35,27,39,.94)!important;border-color:#5a4354!important;color:#f8edf2!important}
+html[data-theme="dark"] .floating-card strong{color:#fff4f8!important}
+html[data-theme="dark"] .navlinks{background:#211b24!important}
+html[data-theme="dark"] .theme-toggle{background:#332633!important;color:#ffe8f0!important;border-color:#806078!important}
+html[data-theme="dark"] .theme-toggle:hover{background:#493044!important}
+html[data-theme="dark"] .field input,html[data-theme="dark"] .field select,html[data-theme="dark"] .field textarea{background:#1b1720!important;color:#fff!important;border-color:#594657!important}
+html[data-theme="dark"] .field select option{background:#211b24;color:#fff}
+html[data-theme="dark"] .footer-links a:not(.social-link){background:linear-gradient(135deg,#e5c58f,#c5a36d)!important;color:#241a22!important}
+html[data-theme="dark"] .section-head h2,html[data-theme="dark"] .about-text h2,html[data-theme="dark"] .contact-info h2{color:#fff2f7!important}
+@media(max-width:850px){.navlinks{background:var(--ea-surface)!important}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
 </head>
 <body>
   <div id="eventaura-welcome" role="status" aria-label="Welcome to EventAura">
